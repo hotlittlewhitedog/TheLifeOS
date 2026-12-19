@@ -1,7 +1,7 @@
-# TheLifeOS
+# The Life OS
 A lightweight, entirely offline biblical distribution.
----
-  
+
+~~  
 Hello everyone,  
   
 After developing my Bible-related applications for Android, iOS, macOS, Linux, Windows—and creating both standard AppImages and "AnyLinux" versions—I am now working on a new project: "The Life OS."  
