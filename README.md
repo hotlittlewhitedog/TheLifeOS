@@ -29,7 +29,7 @@ A computer that might otherwise be considered obsolete is transformed into a ded
 The project is currently under development. If you would like to share ideas, help with testing, or simply follow its progress, please feel free to get in touch! ☺️👍  
   
 ## Contact
-Download: [Google Drive](https://drive.google.com/drive/u/1/folders/1vDAmHtKLxw3bn0gIPf-vFWR3eI292EPE)
+Download: [Google Drive](https://drive.google.com/drive/u/1/folders/1vDAmHtKLxw3bn0gIPf-vFWR3eI292EPE)  
 Official website: https://biblemulti.org  
 Gitlab: https://gitlab.com/hotlittlewhitedog  
 Github: https://github.com/hotlittlewhitedog  
