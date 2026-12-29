@@ -31,8 +31,11 @@ A computer that might otherwise be considered obsolete is transformed into a ded
 The project is currently under development. If you would like to share ideas, help with testing, or simply follow its progress, please feel free to get in touch! ☺️👍  
   
 ## Contact
-|Official website | https://biblemulti.org |  
-|Download | [SourceForge](https://sourceforge.net/projects/thelifeos/) \| [Google Drive](https://drive.google.com/drive/folders/1zFz3dxz3NslRgRyV7T1vyJyAMTBDE40O?usp=sharing) \| [kDrive](https://kdrive.infomaniak.com/app/share/1237123/df4acc81-ff78-467a-93a3-5071f88d5d7c) \| [pCloud](https://e.pcloud.link/publink/show?code=kZ8qdPZdfNaKcqD5qkrQveW6Qdo8pBNHPlk) |   
+
+| --- | --- |  
+| Official website | https://biblemulti.org |  
+| Download | [SourceForge](https://sourceforge.net/projects/thelifeos/) \| [Google Drive](https://drive.google.com/drive/folders/1zFz3dxz3NslRgRyV7T1vyJyAMTBDE40O?usp=sharing) \| [kDrive](https://kdrive.infomaniak.com/app/share/1237123/df4acc81-ff78-467a-93a3-5071f88d5d7c) \| [pCloud](https://e.pcloud.link/publink/show?code=kZ8qdPZdfNaKcqD5qkrQveW6Qdo8pBNHPlk) |   
 | Gitlab | https://gitlab.com/hotlittlewhitedog |  
 | Github | https://github.com/hotlittlewhitedog |   
 | Email | hotlittlewhitedog@gmail.com |  
+| --- | --- |  
