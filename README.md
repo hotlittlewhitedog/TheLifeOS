@@ -8,13 +8,15 @@ After developing my Bible related applications for Android, iOS, macOS, Linux, W
   
 The concept is to design a very lightweight "live" Linux distribution that operates entirely offline, built to boot up quickly and automatically launch one of the Bible applications on screen.  
   
-This distribution will include my apps: "The Life" (a graphical application developed using Flutter) and "The Sonofman" (a terminal based application developed in Python using ncurses).
+This distribution will include 31 Bibles & my apps: "The Life" (a graphical application) and "The Sonofman" (a terminal application), text editors.  
   
+Let's make it simple, no distraction, only the Bible!  
+    
 ## Objectives
-- A lightweight Linux system, based on antiX 26.1 Core
+- A lightweight Linux system, based on antiX
 - Designed for older x86_64 computers with at least 2 GB of RAM
 - A simple graphical environment (IceWM), with automatic launching via the GRUB menu
-- A live medium (CD or USB flash drive) that requires no installation
+- A live medium (DVD or USB flash drive) that requires no installation
 - A strong focus on privacy: it operates entirely offline with no network connection and clears any temporary traces  
   
 Version 0.1 aims to get the Bible applications running within a minimal, functional environment. Data persistence to save your bookmarks and personal settings may be added in a future version.  
@@ -29,8 +31,8 @@ A computer that might otherwise be considered obsolete is transformed into a ded
 The project is currently under development. If you would like to share ideas, help with testing, or simply follow its progress, please feel free to get in touch! ☺️👍  
   
 ## Contact
-Download: [SourceForge](https://sourceforge.net/projects/thelifeos/) | [Google Drive](https://drive.google.com/drive/u/1/folders/1vDAmHtKLxw3bn0gIPf-vFWR3eI292EPE)  
-Official website: https://biblemulti.org  
-Gitlab: https://gitlab.com/hotlittlewhitedog  
-Github: https://github.com/hotlittlewhitedog  
-Email: hotlittlewhitedog@gmail.com  
+|Official website | https://biblemulti.org |  
+|Download | [SourceForge](https://sourceforge.net/projects/thelifeos/) \| [Google Drive](https://drive.google.com/drive/folders/1zFz3dxz3NslRgRyV7T1vyJyAMTBDE40O?usp=sharing) \| [kDrive](https://kdrive.infomaniak.com/app/share/1237123/df4acc81-ff78-467a-93a3-5071f88d5d7c) \| [pCloud](https://e.pcloud.link/publink/show?code=kZ8qdPZdfNaKcqD5qkrQveW6Qdo8pBNHPlk) |   
+| Gitlab | https://gitlab.com/hotlittlewhitedog |  
+| Github | https://github.com/hotlittlewhitedog |   
+| Email | hotlittlewhitedog@gmail.com |  
