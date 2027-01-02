@@ -17,6 +17,7 @@ Let's make it simple, no distraction, only the Bible!
 - Designed for older x86_64 computers with at least 2 GB of RAM
 - A simple graphical environment (IceWM), with automatic launching via the GRUB menu
 - A live medium (DVD or USB flash drive) that requires no installation
+- A strong effort to display correctly the texts in CJK (chinese, japonese, korean), arabic, hindi, bengali...
 - A strong focus on privacy: it operates entirely offline with no network connection and clears any temporary traces  
   
 Version 0.1 aims to get the Bible applications running within a minimal, functional environment. Data persistence to save your bookmarks and personal settings may be added in a future version.  
